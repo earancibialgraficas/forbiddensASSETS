@@ -1,0 +1,27 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panelGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0000" />
+      <stop offset="50%" style="stop-color:#0a0000" />
+      <stop offset="100%" style="stop-color:#330000" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo del panel -->
+  <rect x="20" y="20" width="760" height="460" fill="url(#panelGradient)" stroke="#ff1111" stroke-width="3" rx="5"/>
+  
+  <!-- Borde interior decorativo -->
+  <rect x="25" y="25" width="750" height="450" fill="none" stroke="#ff6600" stroke-width="1" opacity="0.6" rx="3"/>
+  
+  <!-- Línea superior decorativa -->
+  <line x1="20" y1="60" x2="780" y2="60" stroke="#ff4444" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Esquinas decorativas -->
+  <polygon points="20,20 60,20 20,60" fill="#ff1111" opacity="0.7"/>
+  <polygon points="780,20 740,20 780,60" fill="#ff6600" opacity="0.7"/>
+  <polygon points="20,480 20,440 60,480" fill="#ff6600" opacity="0.7"/>
+  <polygon points="780,480 780,440 740,480" fill="#ff1111" opacity="0.7"/>
+  
+  <!-- Líneas decorativas en bordes -->
+  <line x1="20" y1="80" x2="780" y2="80" stroke="#ff1111" stroke-width="1" opacity="0.3" stroke-dasharray="10,5"/>
+</svg>

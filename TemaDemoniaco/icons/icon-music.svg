@@ -1,0 +1,13 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icono música (nota musical) -->
+  <!-- Primera nota -->
+  <circle cx="12" cy="34" r="6" fill="#ff1111"/>
+  <line x1="18" y1="34" x2="18" y2="12" stroke="#ff6600" stroke-width="2.5"/>
+  
+  <!-- Segunda nota -->
+  <circle cx="28" cy="28" r="6" fill="#ff6600"/>
+  <line x1="34" y1="28" x2="34" y2="8" stroke="#ff1111" stroke-width="2.5"/>
+  
+  <!-- Línea conectora (ligadura) -->
+  <path d="M 18 12 Q 26 10 34 8" fill="none" stroke="#ff3333" stroke-width="2" opacity="0.8"/>
+</svg>

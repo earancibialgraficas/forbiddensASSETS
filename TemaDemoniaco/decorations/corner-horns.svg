@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="hornGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Cuerno izquierdo -->
+  <polygon points="50,200 100,50 120,180 80,200" fill="#ff1111" stroke="#ff6600" stroke-width="3" filter="url(#hornGlow)"/>
+  <polygon points="55,200 105,70 115,180" fill="#ff4444" opacity="0.7"/>
+  
+  <!-- Cuerno derecho -->
+  <polygon points="350,200 300,50 280,180 320,200" fill="#ff1111" stroke="#ff6600" stroke-width="3" filter="url(#hornGlow)"/>
+  <polygon points="345,200 295,70 285,180" fill="#ff4444" opacity="0.7"/>
+  
+  <!-- Decoración central -->
+  <circle cx="200" cy="200" r="30" fill="none" stroke="#ff6600" stroke-width="2" opacity="0.7"/>
+  <circle cx="200" cy="200" r="35" fill="none" stroke="#ff1111" stroke-width="1" opacity="0.5"/>
+</svg>

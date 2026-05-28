@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1920 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="topbarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0000" />
+      <stop offset="50%" style="stop-color:#0a0000" />
+      <stop offset="100%" style="stop-color:#330000" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo topbar -->
+  <rect width="1920" height="80" fill="url(#topbarGrad)"/>
+  
+  <!-- Línea superior roja -->
+  <rect y="0" width="1920" height="3" fill="#ff1111" opacity="0.8"/>
+  
+  <!-- Línea inferior naranja -->
+  <rect y="77" width="1920" height="3" fill="#ff6600" opacity="0.7"/>
+  
+  <!-- Rectángulos decorativos en lados -->
+  <rect x="20" y="15" width="200" height="50" fill="none" stroke="#ff4444" stroke-width="2" opacity="0.5"/>
+  <rect x="1700" y="15" width="200" height="50" fill="none" stroke="#ff4444" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Patrón de líneas verticales sutiles -->
+  <g opacity="0.2">
+    <line x1="300" y1="0" x2="300" y2="80" stroke="#ff1111" stroke-width="1"/>
+    <line x1="600" y1="0" x2="600" y2="80" stroke="#ff1111" stroke-width="1"/>
+    <line x1="900" y1="0" x2="900" y2="80" stroke="#ff1111" stroke-width="1"/>
+    <line x1="1200" y1="0" x2="1200" y2="80" stroke="#ff1111" stroke-width="1"/>
+    <line x1="1500" y1="0" x2="1500" y2="80" stroke="#ff1111" stroke-width="1"/>
+    <line x1="1800" y1="0" x2="1800" y2="80" stroke="#ff1111" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="pentaGlow">
+      <feGaussianBlur stdDeviation="5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Pentágrama (pentagrama satánico) -->
+  <polygon points="150,30 190,110 270,110 205,160 240,240 150,190 60,240 95,160 30,110 110,110" 
+           fill="none" stroke="#ff1111" stroke-width="3" filter="url(#pentaGlow)"/>
+  
+  <!-- Pentágrama interior -->
+  <polygon points="150,50 175,110 240,110 195,155 220,215 150,170 80,215 105,155 60,110 125,110" 
+           fill="none" stroke="#ff6600" stroke-width="2" opacity="0.7" filter="url(#pentaGlow)"/>
+  
+  <!-- Círculo externo -->
+  <circle cx="150" cy="150" r="140" fill="none" stroke="#ff1111" stroke-width="2" opacity="0.5"/>
+  <circle cx="150" cy="150" r="145" fill="none" stroke="#ff6600" stroke-width="1" opacity="0.3" stroke-dasharray="5,5"/>
+  
+  <!-- Brillo central -->
+  <circle cx="150" cy="150" r="20" fill="#ffff00" opacity="0.3" filter="url(#pentaGlow)"/>
+</svg>

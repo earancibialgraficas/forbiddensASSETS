@@ -1,0 +1,17 @@
+<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="onlinePulse">
+      <animate attributeName="r" values="5;8;5" dur="2s" repeatCount="indefinite"/>
+    </filter>
+  </defs>
+  
+  <!-- Círculo base -->
+  <circle cx="20" cy="20" r="15" fill="#0a0000" stroke="#00ff00" stroke-width="2"/>
+  
+  <!-- Punto verde de online -->
+  <circle cx="20" cy="20" r="8" fill="#00ff00" opacity="0.8"/>
+  <circle cx="20" cy="20" r="6" fill="#00ff00"/>
+  
+  <!-- Glow de actividad -->
+  <circle cx="20" cy="20" r="10" fill="none" stroke="#00ff00" stroke-width="1" opacity="0.3" filter="url(#onlinePulse)"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bannerFire1" cx="15%" cy="50%">
+      <stop offset="0%" style="stop-color:#ff6600;stop-opacity:0.9" />
+      <stop offset="40%" style="stop-color:#ff1111;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#0a0000;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="bannerFire2" cx="85%" cy="50%">
+      <stop offset="0%" style="stop-color:#ff1111;stop-opacity:0.8" />
+      <stop offset="40%" style="stop-color:#ff4444;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#0a0000;stop-opacity:0" />
+    </radialGradient>
+    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0000" />
+      <stop offset="50%" style="stop-color:#0a0000" />
+      <stop offset="100%" style="stop-color:#330000" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Base -->
+  <rect width="1200" height="400" fill="url(#bannerGrad)"/>
+  
+  <!-- Fuegos decorativos -->
+  <circle cx="150" cy="200" r="350" fill="url(#bannerFire1)"/>
+  <circle cx="1050" cy="200" r="350" fill="url(#bannerFire2)"/>
+  
+  <!-- Línea superior decorativa -->
+  <line x1="0" y1="10" x2="1200" y2="10" stroke="#ff1111" stroke-width="3" opacity="0.8"/>
+  
+  <!-- Línea inferior decorativa -->
+  <line x1="0" y1="390" x2="1200" y2="390" stroke="#ff6600" stroke-width="3" opacity="0.8"/>
+  
+  <!-- Triángulos decorativos esquinas -->
+  <polygon points="0,0 50,0 0,50" fill="#ff4444" opacity="0.6"/>
+  <polygon points="1200,0 1150,0 1200,50" fill="#ff6600" opacity="0.6"/>
+  <polygon points="0,400 50,400 0,350" fill="#ff6600" opacity="0.6"/>
+  <polygon points="1200,400 1150,400 1200,350" fill="#ff4444" opacity="0.6"/>
+</svg>

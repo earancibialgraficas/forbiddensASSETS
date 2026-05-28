@@ -1,0 +1,25 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="fireEffect">
+      <feTurbulence baseFrequency="0.03" numOctaves="6" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="30" />
+    </filter>
+  </defs>
+  
+  <!-- Base -->
+  <rect width="512" height="512" fill="#000000"/>
+  
+  <!-- Llamas de fuego -->
+  <path d="M 100 400 Q 90 300 100 200 Q 110 150 120 100 Q 130 130 140 200 Q 150 300 140 400 Z" 
+        fill="#ff1111" opacity="0.9" filter="url(#fireEffect)"/>
+  <path d="M 180 400 Q 170 280 190 150 Q 200 80 210 50 Q 220 100 230 180 Q 240 300 220 400 Z" 
+        fill="#ff6600" opacity="0.85" filter="url(#fireEffect)"/>
+  <path d="M 280 400 Q 270 310 280 180 Q 290 100 310 30 Q 320 90 330 200 Q 340 310 320 400 Z" 
+        fill="#ff3333" opacity="0.88" filter="url(#fireEffect)"/>
+  <path d="M 380 400 Q 370 290 390 150 Q 400 70 420 20 Q 430 80 440 190 Q 450 300 430 400 Z" 
+        fill="#ff4444" opacity="0.82" filter="url(#fireEffect)"/>
+  
+  <!-- Brillo central superior -->
+  <ellipse cx="256" cy="150" rx="80" ry="120" fill="#ffff00" opacity="0.3" filter="url(#fireEffect)"/>
+  <ellipse cx="256" cy="100" rx="60" ry="80" fill="#ffffff" opacity="0.2" filter="url(#fireEffect)"/>
+</svg>

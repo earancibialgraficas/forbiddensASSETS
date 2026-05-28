@@ -1,0 +1,28 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="ornamentGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Ornamento demoniaco (corona infernal) -->
+  <!-- Base circular -->
+  <circle cx="150" cy="150" r="100" fill="none" stroke="#ff1111" stroke-width="3" filter="url(#ornamentGlow)"/>
+  
+  <!-- Picos superiores (4) -->
+  <polygon points="150,50 170,90 150,70 130,90" fill="#ff1111" filter="url(#ornamentGlow)"/>
+  <polygon points="230,80 250,100 220,90" fill="#ff6600" opacity="0.8" filter="url(#ornamentGlow)"/>
+  <polygon points="70,80 50,100 80,90" fill="#ff6600" opacity="0.8" filter="url(#ornamentGlow)"/>
+  <polygon points="150,250 170,210 150,230 130,210" fill="#ff1111" filter="url(#ornamentGlow)"/>
+  
+  <!-- Decoración interior -->
+  <circle cx="150" cy="150" r="70" fill="none" stroke="#ff6600" stroke-width="2" opacity="0.7"/>
+  <circle cx="150" cy="150" r="40" fill="none" stroke="#ff1111" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Núcleo brillante -->
+  <circle cx="150" cy="150" r="15" fill="#ffff00" opacity="0.4" filter="url(#ornamentGlow)"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="particleGlow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Base -->
+  <rect width="512" height="512" fill="#0a0000"/>
+  
+  <!-- Partículas de lava (círculos de varios tamaños) -->
+  <circle cx="80" cy="100" r="12" fill="#ff6600" opacity="0.8" filter="url(#particleGlow)"/>
+  <circle cx="200" cy="150" r="8" fill="#ff1111" opacity="0.7" filter="url(#particleGlow)"/>
+  <circle cx="450" cy="120" r="10" fill="#ff3333" opacity="0.75" filter="url(#particleGlow)"/>
+  <circle cx="150" cy="300" r="14" fill="#ff6600" opacity="0.7" filter="url(#particleGlow)"/>
+  <circle cx="380" cy="250" r="9" fill="#ff1111" opacity="0.65" filter="url(#particleGlow)"/>
+  
+  <circle cx="100" cy="420" r="11" fill="#ff3333" opacity="0.72" filter="url(#particleGlow)"/>
+  <circle cx="320" cy="450" r="13" fill="#ff6600" opacity="0.68" filter="url(#particleGlow)"/>
+  <circle cx="480" cy="380" r="10" fill="#ff1111" opacity="0.7" filter="url(#particleGlow)"/>
+  
+  <!-- Partículas pequeñas secundarias -->
+  <circle cx="50" cy="200" r="5" fill="#ff4444" opacity="0.6" filter="url(#particleGlow)"/>
+  <circle cx="300" cy="100" r="6" fill="#ffff00" opacity="0.5" filter="url(#particleGlow)"/>
+  <circle cx="500" cy="300" r="5" fill="#ff6600" opacity="0.55" filter="url(#particleGlow)"/>
+  <circle cx="200" cy="500" r="7" fill="#ff1111" opacity="0.6" filter="url(#particleGlow)"/>
+  
+  <!-- Líneas de energía conectando partículas -->
+  <line x1="80" y1="100" x2="200" y2="150" stroke="#ff6600" stroke-width="1" opacity="0.3"/>
+  <line x1="200" y1="150" x2="450" y2="120" stroke="#ff1111" stroke-width="1" opacity="0.3"/>
+  <line x1="150" y1="300" x2="380" y2="250" stroke="#ff3333" stroke-width="1" opacity="0.3"/>
+</svg>

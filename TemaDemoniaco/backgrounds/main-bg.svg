@@ -1,0 +1,58 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="fire1" cx="20%" cy="30%">
+      <stop offset="0%" style="stop-color:#ff6600;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#ff3333;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#0a0000;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="fire2" cx="80%" cy="70%">
+      <stop offset="0%" style="stop-color:#ff1111;stop-opacity:0.6" />
+      <stop offset="60%" style="stop-color:#330000;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#0a0000;stop-opacity:0" />
+    </radialGradient>
+    <linearGradient id="lavaFlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0000" />
+      <stop offset="30%" style="stop-color:#1a0000" />
+      <stop offset="60%" style="stop-color:#330000" />
+      <stop offset="100%" style="stop-color:#0a0000" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Base negra -->
+  <rect width="1920" height="1080" fill="#0a0000"/>
+  
+  <!-- Gradiente base de lava -->
+  <rect width="1920" height="1080" fill="url(#lavaFlow)"/>
+  
+  <!-- Fuego radial lado izquierdo -->
+  <circle cx="300" cy="300" r="600" fill="url(#fire1)" filter="url(#glow)"/>
+  
+  <!-- Fuego radial lado derecho -->
+  <circle cx="1620" cy="800" r="700" fill="url(#fire2)" filter="url(#glow)"/>
+  
+  <!-- Grietas de lava arriba -->
+  <path d="M 100 50 Q 300 100 500 80 T 900 60 T 1300 90 T 1700 70" 
+        stroke="#ff4444" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 150 45 Q 350 95 550 75 T 950 55 T 1350 85 T 1750 65" 
+        stroke="#ff1111" stroke-width="1" fill="none" opacity="0.4"/>
+  
+  <!-- Partículas flotantes de lava -->
+  <circle cx="200" cy="150" r="15" fill="#ff6600" opacity="0.7" filter="url(#glow)"/>
+  <circle cx="800" cy="200" r="12" fill="#ff3333" opacity="0.6" filter="url(#glow)"/>
+  <circle cx="1500" cy="100" r="18" fill="#ff1111" opacity="0.65" filter="url(#glow)"/>
+  <circle cx="400" cy="900" r="14" fill="#ff4444" opacity="0.5" filter="url(#glow)"/>
+  <circle cx="1300" cy="950" r="16" fill="#ff6600" opacity="0.6" filter="url(#glow)"/>
+  
+  <!-- Líneas de energía demoníaca -->
+  <line x1="0" y1="540" x2="200" y2="520" stroke="#ff1111" stroke-width="3" opacity="0.4"/>
+  <line x1="1720" y1="540" x2="1920" y2="560" stroke="#ff4444" stroke-width="3" opacity="0.4"/>
+  <line x1="960" y1="0" x2="960" y2="150" stroke="#ff6600" stroke-width="2" opacity="0.3"/>
+  <line x1="960" y1="930" x2="960" y2="1080" stroke="#ff3333" stroke-width="2" opacity="0.3"/>
+</svg>

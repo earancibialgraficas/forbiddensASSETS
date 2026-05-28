@@ -1,0 +1,32 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glowRad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#ffff00;stop-opacity:0.9" />
+      <stop offset="40%" style="stop-color:#ff6600;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#ff1111;stop-opacity:0" />
+    </radialGradient>
+    <filter id="glowFilter">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Base oscura -->
+  <rect width="256" height="256" fill="#0a0000"/>
+  
+  <!-- Núcleo de brillo -->
+  <circle cx="128" cy="128" r="100" fill="url(#glowRad)" filter="url(#glowFilter)"/>
+  
+  <!-- Rayos de luz -->
+  <line x1="128" y1="28" x2="128" y2="0" stroke="#ffff00" stroke-width="4" opacity="0.8" filter="url(#glowFilter)"/>
+  <line x1="128" y1="228" x2="128" y2="256" stroke="#ffff00" stroke-width="4" opacity="0.8" filter="url(#glowFilter)"/>
+  <line x1="28" y1="128" x2="0" y2="128" stroke="#ffff00" stroke-width="4" opacity="0.8" filter="url(#glowFilter)"/>
+  <line x1="228" y1="128" x2="256" y2="128" stroke="#ffff00" stroke-width="4" opacity="0.8" filter="url(#glowFilter)"/>
+  <line x1="70" y1="70" x2="50" y2="50" stroke="#ff6600" stroke-width="3" opacity="0.6" filter="url(#glowFilter)"/>
+  <line x1="186" y1="186" x2="206" y2="206" stroke="#ff6600" stroke-width="3" opacity="0.6" filter="url(#glowFilter)"/>
+  <line x1="186" y1="70" x2="206" y2="50" stroke="#ff6600" stroke-width="3" opacity="0.6" filter="url(#glowFilter)"/>
+  <line x1="70" y1="186" x2="50" y2="206" stroke="#ff6600" stroke-width="3" opacity="0.6" filter="url(#glowFilter)"/>
+</svg>

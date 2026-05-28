@@ -1,0 +1,17 @@
+<svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="moderadorBadgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6600" />
+      <stop offset="100%" style="stop-color:#cc5500" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Badge MODERADOR -->
+  <rect x="5" y="5" width="110" height="30" rx="4" fill="url(#moderadorBadgeGrad)" stroke="#ffff00" stroke-width="1.5"/>
+  
+  <!-- Escudo (símbolo de moderador) -->
+  <polygon points="20,8 20,18 25,22 20,20 15,22 20,18 20,8" fill="#ffffff"/>
+  
+  <!-- Texto -->
+  <text x="60" y="26" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">MODERADOR</text>
+</svg>

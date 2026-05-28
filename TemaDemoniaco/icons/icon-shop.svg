@@ -1,0 +1,12 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icono de tienda (bolsa de compras) -->
+  <path d="M 16 28 L 20 16 L 44 16 L 48 28 L 48 50 Q 48 52 46 52 L 18 52 Q 16 52 16 50 Z" 
+        fill="none" stroke="#ff1111" stroke-width="2.5" stroke-linejoin="round"/>
+  
+  <!-- Asa de la bolsa -->
+  <path d="M 24 16 Q 24 8 32 8 Q 40 8 40 16" fill="none" stroke="#ff6600" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Monedas/dinero en bolsa -->
+  <circle cx="32" cy="38" r="6" fill="#ff6600" opacity="0.7"/>
+  <circle cx="28" cy="42" r="4" fill="#ffff00" opacity="0.6"/>
+</svg>

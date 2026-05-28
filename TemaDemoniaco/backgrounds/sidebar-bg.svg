@@ -1,0 +1,36 @@
+<svg viewBox="0 0 300 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sidebarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0a0000" />
+      <stop offset="50%" style="stop-color:#1a0000" />
+      <stop offset="100%" style="stop-color:#0a0000" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo base -->
+  <rect width="300" height="1080" fill="url(#sidebarGrad)"/>
+  
+  <!-- Borde derecho rojo -->
+  <rect x="280" y="0" width="20" height="1080" fill="#ff1111" opacity="0.6"/>
+  
+  <!-- Líneas decorativas horizontales -->
+  <line x1="0" y1="100" x2="300" y2="100" stroke="#ff4444" stroke-width="1" opacity="0.3"/>
+  <line x1="0" y1="250" x2="300" y2="250" stroke="#ff4444" stroke-width="1" opacity="0.3"/>
+  <line x1="0" y1="400" x2="300" y2="400" stroke="#ff4444" stroke-width="1" opacity="0.3"/>
+  <line x1="0" y1="550" x2="300" y2="550" stroke="#ff4444" stroke-width="1" opacity="0.3"/>
+  <line x1="0" y1="700" x2="300" y2="700" stroke="#ff4444" stroke-width="1" opacity="0.3"/>
+  <line x1="0" y1="850" x2="300" y2="850" stroke="#ff4444" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Patrón diagonal sutil -->
+  <g opacity="0.1">
+    <line x1="0" y1="0" x2="300" y2="300" stroke="#ff1111" stroke-width="40"/>
+    <line x1="0" y1="100" x2="300" y2="400" stroke="#ff1111" stroke-width="40"/>
+    <line x1="0" y1="200" x2="300" y2="500" stroke="#ff1111" stroke-width="40"/>
+    <line x1="0" y1="300" x2="300" y2="600" stroke="#ff1111" stroke-width="40"/>
+    <line x1="0" y1="400" x2="300" y2="700" stroke="#ff1111" stroke-width="40"/>
+    <line x1="0" y1="500" x2="300" y2="800" stroke="#ff1111" stroke-width="40"/>
+    <line x1="0" y1="600" x2="300" y2="900" stroke="#ff1111" stroke-width="40"/>
+    <line x1="0" y1="700" x2="300" y2="1000" stroke="#ff1111" stroke-width="40"/>
+    <line x1="0" y1="800" x2="300" y2="1100" stroke="#ff1111" stroke-width="40"/>
+  </g>
+</svg>

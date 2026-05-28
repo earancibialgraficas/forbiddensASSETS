@@ -1,0 +1,25 @@
+<svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="legendaryBadgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffff00" />
+      <stop offset="50%" style="stop-color:#ff6600" />
+      <stop offset="100%" style="stop-color:#ff1111" />
+    </linearGradient>
+    <filter id="legendaryGlowBadge">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Badge LEGENDARY -->
+  <rect x="5" y="5" width="110" height="30" rx="4" fill="url(#legendaryBadgeGrad)" stroke="#ffff00" stroke-width="2" filter="url(#legendaryGlowBadge)"/>
+  
+  <!-- Llama (símbolo de legendario) -->
+  <polygon points="20,8 22,14 20,16 22,14 20,8" fill="#ff1111"/>
+  
+  <!-- Texto -->
+  <text x="60" y="26" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">LEGENDARY</text>
+</svg>

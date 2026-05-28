@@ -1,0 +1,16 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="iconGlow">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  
+  <!-- Icono de estadísticas (gráfico de barras) -->
+  <rect x="8" y="40" width="8" height="16" fill="#ff1111" filter="url(#iconGlow)"/>
+  <rect x="20" y="32" width="8" height="24" fill="#ff6600" filter="url(#iconGlow)"/>
+  <rect x="32" y="24" width="8" height="32" fill="#ff3333" filter="url(#iconGlow)"/>
+  <rect x="44" y="28" width="8" height="28" fill="#ff1111" filter="url(#iconGlow)"/>
+  
+  <!-- Línea base -->
+  <line x1="4" y1="56" x2="60" y2="56" stroke="#ff6600" stroke-width="2" opacity="0.7"/>
+</svg>

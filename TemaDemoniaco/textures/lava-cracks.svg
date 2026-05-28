@@ -1,0 +1,22 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Base -->
+  <rect width="512" height="512" fill="#1a0000"/>
+  
+  <!-- Grietas principales -->
+  <path d="M 0 100 L 50 120 L 100 110 L 150 140 L 200 120 L 250 150 L 300 130 L 350 160 L 400 140 L 450 170 L 512 150" 
+        stroke="#ff1111" stroke-width="12" fill="none" stroke-linecap="round"/>
+  
+  <!-- Grietas secundarias -->
+  <path d="M 0 250 L 60 260 L 120 245 L 180 270 L 240 255 L 300 280 L 360 260 L 420 290 L 512 270" 
+        stroke="#ff4444" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.8"/>
+  
+  <!-- Grietas terciarias -->
+  <path d="M 20 400 L 80 390 L 140 410 L 200 395 L 260 415 L 320 400 L 380 420 L 440 405 L 512 425" 
+        stroke="#ff6600" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+  
+  <!-- Detalle de fuego en grietas -->
+  <ellipse cx="75" cy="120" rx="15" ry="25" fill="#ff6600" opacity="0.6"/>
+  <ellipse cx="175" cy="140" rx="12" ry="20" fill="#ff3333" opacity="0.5"/>
+  <ellipse cx="310" cy="150" rx="14" ry="22" fill="#ff1111" opacity="0.6"/>
+  <ellipse cx="420" cy="290" rx="13" ry="18" fill="#ff4444" opacity="0.55"/>
+</svg>
